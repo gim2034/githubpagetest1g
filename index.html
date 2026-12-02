@@ -1,1 +1,83 @@
-<h1>Github pages test</h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión Lunar</title>
+    <link rel="stylesheet" href="color.css">
+</head>
+<body>
+
+    <main class="escena">
+
+        <div class="estrellas"></div>
+
+        <h1 id="titulo">MISIÓN LUNAR</h1>
+        <p id="subtitulo">Introduce tu acceso para despegar</p>
+
+        <div class="estado">
+            <div id="estadoVuelo">EN ESPERA</div>
+            <div id="contador"></div>
+            <div id="altitud">Altitud: 0 km</div>
+        </div>
+
+        <!-- LUNA -->
+        <div class="luna" id="luna">
+            <div class="crater crater1"></div>
+            <div class="crater crater2"></div>
+            <div class="crater crater3"></div>
+            <div class="crater crater4"></div>
+
+            <div class="bandera">
+                <div class="mastil"></div>
+                <div class="tela"></div>
+            </div>
+        </div>
+
+        <!-- TRAYECTORIA -->
+        <svg class="trayectoria" viewBox="0 0 1000 600"
+             preserveAspectRatio="none">
+            <polyline
+                points="120,510 230,420 350,350 470,280 600,220 730,150 850,100"
+                class="linea"
+            />
+
+            <circle cx="230" cy="420" r="5" class="punto"/>
+            <circle cx="350" cy="350" r="5" class="punto"/>
+            <circle cx="470" cy="280" r="5" class="punto"/>
+            <circle cx="600" cy="220" r="5" class="punto"/>
+            <circle cx="730" cy="150" r="5" class="punto"/>
+        </svg>
+
+        <!-- COHETE -->
+        <div id="cohete">🚀</div>
+
+        <!-- LOGIN -->
+        <div class="panel" id="panel">
+            <h2>Bienvenido</h2>
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Nombre de usuario"
+                autocomplete="off"
+            >
+
+            <input
+                type="password"
+                id="contrasena"
+                placeholder="Contraseña"
+            >
+
+            <button id="botonLogin">DESPEGAR</button>
+
+            <p id="mensaje">Sistema preparado</p>
+        </div>
+
+        <button id="reiniciar" class="reiniciar">REINICIAR MISIÓN</button>
+
+    </main>
+
+    <script src="accion.js"></script>
+</body>
+</html>
